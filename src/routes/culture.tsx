@@ -48,7 +48,7 @@ function WorkCard({ work }: { work: CultureWork }) {
         <div className="aspect-[16/10] overflow-hidden border-b border-[var(--color-border)] bg-[var(--color-bg)]">
           <img
             src={work.image}
-            alt=""
+            alt={work.title}
             className="h-full w-full object-cover"
             loading="lazy"
           />
@@ -122,7 +122,7 @@ function TaleCard({ tale }: { tale: CultureTale }) {
         <div className="aspect-[21/9] overflow-hidden border-b border-[var(--color-border)]">
           <img
             src={tale.image}
-            alt=""
+            alt={tale.title}
             className="h-full w-full object-cover"
             loading="lazy"
           />
@@ -290,7 +290,7 @@ function CulturePage() {
                 <div className="aspect-[3/4] w-28 shrink-0 overflow-hidden border-r border-[var(--color-border)] bg-[var(--color-bg)] sm:w-32">
                   <img
                     src={k.portrait}
-                    alt=""
+                    alt={`${k.name} — ${k.title}`}
                     className="h-full w-full object-cover transition duration-300 group-hover:scale-[1.03]"
                     loading="lazy"
                   />

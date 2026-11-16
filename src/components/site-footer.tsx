@@ -36,6 +36,12 @@ export function SiteFooter() {
           <Link to="/culture" className="hover:text-[var(--color-primary-soft)]">
             Culture
           </Link>
+          <Link to="/hang" className="hover:text-[var(--color-primary-soft)]">
+            Hang it
+          </Link>
+          <Link to="/aether-core" className="hover:text-[var(--color-primary-soft)]">
+            Aether Core
+          </Link>
           <a href="/culture#rituals" className="hover:text-[var(--color-primary-soft)]">
             Living Practices
           </a>

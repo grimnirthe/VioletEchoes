@@ -1640,6 +1640,7 @@ export const nav: NavItem[] = [
       { to: "/city", label: "City overview", note: "Districts · dual-layer" },
       { to: "/bible/districts", label: "Districts of the Nexus", note: "Spatial master plan" },
       { to: "/systems", label: "Systems", note: "Spines · Eimyrja · Bifrost" },
+      { to: "/aether-core", label: "Aether Core", note: "Blueprint · cold-start ring" },
       { to: "/bible", label: "World Bible", note: "Public entries" },
       { to: "/bible/companions", label: "Companion docs", note: "Full frameworks" },
     ],
@@ -1653,6 +1654,7 @@ export const nav: NavItem[] = [
       { to: "/culture#rituals", label: "Living Practices", note: "Velora · soft law · coat & thread" },
       { to: "/training", label: "Resident Training", note: "Walk + flashcards" },
       { to: "/culture#art", label: "Hung Works", note: "Art wall · atelier originals" },
+      { to: "/hang", label: "Hang it", note: "Bring something for the wall" },
       {
         to: "/culture#fashion",
         label: "Soft Law · Hard Rain",
