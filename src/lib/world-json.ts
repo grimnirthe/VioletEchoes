@@ -42,7 +42,7 @@ export function worldJsonPayload() {
         updatesJson: "/api/updates.json",
         commitsJson: "/api/commits.json",
         companions: "/bible/companions",
-        docs: "/docs/",
+        docs: "/bible/companions",
         worldJson: "/world.json",
         thisJson: "/api/world.json",
       },

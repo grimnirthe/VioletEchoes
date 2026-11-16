@@ -16,7 +16,7 @@ import {
   tierLabels,
   tierOrder,
 } from "@/data/family";
-import { musicHub, platformLabel, primaryLink, tracks } from "@/data/music";
+import { catalogTracks, musicHub, platformLabel, primaryLink, tracks } from "@/data/music";
 
 export const Route = createFileRoute("/gallery/")({
   component: GalleryPage,
@@ -37,7 +37,7 @@ function GalleryPage() {
   const pending = membersAwaitingPortraits().length;
   const unassigned = portraitPack.filter((f) => !f.assignedTo).length;
   const spotlight = tracks.slice(0, 8);
-  const aethrCount = tracks.filter((t) =>
+  const aethrCount = catalogTracks.filter((t) =>
     t.links.some((l) => l.platform === "aethrmusik"),
   ).length;
 
@@ -76,7 +76,7 @@ function GalleryPage() {
             </Badge>
             <Badge className="text-[var(--color-primary-soft)]">
               <Music2 className="mr-1.5 h-3.5 w-3.5" />
-              {tracks.length} tracks · {aethrCount} on AethrMusik
+              {catalogTracks.length} tracks · {aethrCount} on AethrMusik
             </Badge>
             {pending > 0 ? (
               <Badge className="text-[var(--color-subtle)]">{pending} awaiting art</Badge>

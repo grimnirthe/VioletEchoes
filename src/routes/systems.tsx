@@ -169,7 +169,7 @@ function SystemsPage() {
           </div>
         </section>
 
-        <section className="mt-14">
+        <section id="data-spines" className="mt-14 scroll-mt-24">
           <div className="mb-5 max-w-2xl">
             <p className="text-xs uppercase tracking-[0.2em] text-[var(--color-gold)]">
               #VioletEchoes · Data Spines

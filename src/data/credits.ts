@@ -409,7 +409,7 @@ export const creditSections: CreditSection[] = [
       {
         label: "Working note — Level 3 emergency / Core Tender triage",
         url: "https://docs.google.com/document/d/1e7TUaFs1sNtXvQtGJySr8TPAtsrmI9st7tQDo-09LXY/edit",
-        note: "Gemini + Loom co-dev on Pod failure, haptic shunt, forced Deep Sleep trade-offs (Drive).",
+        note: "Gemini + Loom co-dev on Pod failure, haptic shunt, forced Deep Sleep trade-offs (Drive). Access may require your account.",
         verify: "Open Doc · cross-check emergency tiers in /docs/eimyrja-protonic-core.md",
       },
       {
