@@ -1624,17 +1624,17 @@ export const nav: NavItem[] = [
     label: "Facts",
     children: [
       { to: "/info", label: "Straight Info", note: "Plain words. No lore." },
+      {
+        to: "/info/forgetting-on-purpose",
+        label: "Forgetting on purpose",
+        note: "Position",
+      },
       { to: "/info/edge-computing", label: "Edge computing", note: "Local vs cloud" },
       { to: "/info/on-your-own-machine", label: "On your machine", note: "Weights, memory, privacy" },
       { to: "/info/ai-memory", label: "AI memory", note: "Why it forgets" },
       { to: "/info/when-it-invents", label: "When it invents", note: "Fluent is not true" },
       { to: "/info/energy-cost", label: "Energy cost", note: "Training vs answers" },
       { to: "/info/neuromorphic", label: "Neuromorphic", note: "Chips that spike" },
-      {
-        to: "/info/forgetting-on-purpose",
-        label: "Forgetting on purpose",
-        note: "Position",
-      },
     ],
   },
   {

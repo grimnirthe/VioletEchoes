@@ -54,15 +54,15 @@ export function worldJsonPayload() {
     glossary: glossaryTerms,
     facts: {
       hub: "/info",
-      explanations: straightInfoPages.map((page) => ({
-        title: page.title,
-        url: `/info/${page.slug}`,
-      })),
       position: {
         title: forgettingOnPurpose.title,
         hook: forgettingOnPurpose.hook,
         url: forgettingOnPurpose.path,
       },
+      explanations: straightInfoPages.map((page) => ({
+        title: page.title,
+        url: `/info/${page.slug}`,
+      })),
     },
     latestUpdates: latestUpdates(8),
   };
