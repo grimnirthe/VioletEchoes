@@ -129,8 +129,7 @@ function HomePage() {
                 </p>
                 <h2 className="mt-2 font-display text-3xl text-[var(--color-fg)]">Straight Info</h2>
                 <p className="mt-3 max-w-md text-base leading-relaxed text-[var(--color-muted)]">
-                  How AI actually runs, what it remembers, and what the electricity is for. Plain
-                  words. No lore.
+                  Forgetting on purpose. What we refuse to keep, and what that costs.
                 </p>
               </div>
               <p className="mt-8 text-sm text-[var(--color-primary-soft)]">Open the facts →</p>

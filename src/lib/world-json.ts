@@ -5,6 +5,8 @@ import {
   violetEchoesPayload,
 } from "@/data/pulse";
 import { latestUpdates } from "@/data/updates";
+import { forgettingOnPurpose } from "@/data/forgetting-on-purpose";
+import { straightInfoPages } from "@/data/straight-info";
 import { cityLook, entries, glossaryTerms, principles, siteMeta } from "@/data/world";
 
 export function worldJsonPayload() {
@@ -50,6 +52,18 @@ export function worldJsonPayload() {
     principles,
     entries,
     glossary: glossaryTerms,
+    facts: {
+      hub: "/info",
+      explanations: straightInfoPages.map((page) => ({
+        title: page.title,
+        url: `/info/${page.slug}`,
+      })),
+      position: {
+        title: forgettingOnPurpose.title,
+        hook: forgettingOnPurpose.hook,
+        url: forgettingOnPurpose.path,
+      },
+    },
     latestUpdates: latestUpdates(8),
   };
 }

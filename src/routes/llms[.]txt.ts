@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { llmsContributionBlock } from "@/data/collaborate";
+import { forgettingOnPurpose } from "@/data/forgetting-on-purpose";
+import { straightInfoIntro, straightInfoPages } from "@/data/straight-info";
 import { entries, glossaryTerms, principles, siteMeta, cityLook } from "@/data/world";
 
 export const Route = createFileRoute("/llms.txt")({
@@ -56,6 +58,12 @@ export const Route = createFileRoute("/llms.txt")({
           "- [hearth](/api/hearth): Public mouth. GET status, POST { messages }. Retrieve-first.",
           "- [updates.json](/api/updates.json): Public change log.",
           "- [robots.txt](/robots.txt): Crawl allow + pointers.",
+          "",
+          "## The Facts",
+          "Six explanations, plus one position. The City links on these pages are examples, not evidence.",
+          `- /info — ${straightInfoIntro.title}`,
+          ...straightInfoPages.map((page) => `- /info/${page.slug} — ${page.title}`),
+          `- ${forgettingOnPurpose.path} — Position: ${forgettingOnPurpose.title}`,
           "",
           "## Provenance",
           "- Primary canon is on-site (bible, companions, world.json).",

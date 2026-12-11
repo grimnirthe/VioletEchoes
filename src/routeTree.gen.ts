@@ -42,6 +42,7 @@ import { Route as GallerySlugRouteImport } from './routes/gallery/$slug'
 import { Route as GalleryPackRouteImport } from './routes/gallery/pack'
 import { Route as InfoIndexRouteImport } from './routes/info/index'
 import { Route as InfoSlugRouteImport } from './routes/info/$slug'
+import { Route as InfoForgettingOnPurposeRouteImport } from './routes/info/forgetting-on-purpose'
 import { Route as BibleCompanionsIndexRouteImport } from './routes/bible/companions/index'
 import { Route as BibleCompanionsDocRouteImport } from './routes/bible/companions/$doc'
 
@@ -210,6 +211,11 @@ const InfoSlugRoute = InfoSlugRouteImport.update({
   path: '/info/$slug',
   getParentRoute: () => rootRouteImport,
 } as any)
+const InfoForgettingOnPurposeRoute = InfoForgettingOnPurposeRouteImport.update({
+  id: '/info/forgetting-on-purpose',
+  path: '/info/forgetting-on-purpose',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const BibleCompanionsIndexRoute = BibleCompanionsIndexRouteImport.update({
   id: '/bible/companions/',
   path: '/bible/companions/',
@@ -252,6 +258,7 @@ export interface FileRoutesByFullPath {
   '/gallery/$slug': typeof GallerySlugRoute
   '/gallery/pack': typeof GalleryPackRoute
   '/info/$slug': typeof InfoSlugRoute
+  '/info/forgetting-on-purpose': typeof InfoForgettingOnPurposeRoute
   '/bible/': typeof BibleIndexRoute
   '/gallery/': typeof GalleryIndexRoute
   '/info/': typeof InfoIndexRoute
@@ -289,6 +296,7 @@ export interface FileRoutesByTo {
   '/gallery/$slug': typeof GallerySlugRoute
   '/gallery/pack': typeof GalleryPackRoute
   '/info/$slug': typeof InfoSlugRoute
+  '/info/forgetting-on-purpose': typeof InfoForgettingOnPurposeRoute
   '/bible': typeof BibleIndexRoute
   '/gallery': typeof GalleryIndexRoute
   '/info': typeof InfoIndexRoute
@@ -327,6 +335,7 @@ export interface FileRoutesById {
   '/gallery/$slug': typeof GallerySlugRoute
   '/gallery/pack': typeof GalleryPackRoute
   '/info/$slug': typeof InfoSlugRoute
+  '/info/forgetting-on-purpose': typeof InfoForgettingOnPurposeRoute
   '/bible/': typeof BibleIndexRoute
   '/gallery/': typeof GalleryIndexRoute
   '/info/': typeof InfoIndexRoute
@@ -366,6 +375,7 @@ export interface FileRouteTypes {
     | '/gallery/$slug'
     | '/gallery/pack'
     | '/info/$slug'
+    | '/info/forgetting-on-purpose'
     | '/bible/'
     | '/gallery/'
     | '/info/'
@@ -403,6 +413,7 @@ export interface FileRouteTypes {
     | '/gallery/$slug'
     | '/gallery/pack'
     | '/info/$slug'
+    | '/info/forgetting-on-purpose'
     | '/bible'
     | '/gallery'
     | '/info'
@@ -440,6 +451,7 @@ export interface FileRouteTypes {
     | '/gallery/$slug'
     | '/gallery/pack'
     | '/info/$slug'
+    | '/info/forgetting-on-purpose'
     | '/bible/'
     | '/gallery/'
     | '/info/'
@@ -478,6 +490,7 @@ export interface RootRouteChildren {
   GallerySlugRoute: typeof GallerySlugRoute
   GalleryPackRoute: typeof GalleryPackRoute
   InfoSlugRoute: typeof InfoSlugRoute
+  InfoForgettingOnPurposeRoute: typeof InfoForgettingOnPurposeRoute
   BibleIndexRoute: typeof BibleIndexRoute
   GalleryIndexRoute: typeof GalleryIndexRoute
   InfoIndexRoute: typeof InfoIndexRoute
@@ -718,6 +731,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof InfoSlugRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/info/forgetting-on-purpose': {
+      id: '/info/forgetting-on-purpose'
+      path: '/info/forgetting-on-purpose'
+      fullPath: '/info/forgetting-on-purpose'
+      preLoaderRoute: typeof InfoForgettingOnPurposeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/bible/companions/': {
       id: '/bible/companions/'
       path: '/bible/companions'
@@ -766,6 +786,7 @@ const rootRouteChildren: RootRouteChildren = {
   GallerySlugRoute: GallerySlugRoute,
   GalleryPackRoute: GalleryPackRoute,
   InfoSlugRoute: InfoSlugRoute,
+  InfoForgettingOnPurposeRoute: InfoForgettingOnPurposeRoute,
   BibleIndexRoute: BibleIndexRoute,
   GalleryIndexRoute: GalleryIndexRoute,
   InfoIndexRoute: InfoIndexRoute,

@@ -1630,6 +1630,11 @@ export const nav: NavItem[] = [
       { to: "/info/when-it-invents", label: "When it invents", note: "Fluent is not true" },
       { to: "/info/energy-cost", label: "Energy cost", note: "Training vs answers" },
       { to: "/info/neuromorphic", label: "Neuromorphic", note: "Chips that spike" },
+      {
+        to: "/info/forgetting-on-purpose",
+        label: "Forgetting on purpose",
+        note: "Position",
+      },
     ],
   },
   {
