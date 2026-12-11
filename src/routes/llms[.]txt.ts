@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { blueprintPlates } from "@/data/blueprint";
 import { llmsContributionBlock } from "@/data/collaborate";
+import { forgettingOnPurpose } from "@/data/forgetting-on-purpose";
 import { entries, glossaryTerms, principles, siteMeta, cityLook } from "@/data/world";
 
 export const Route = createFileRoute("/llms.txt")({
@@ -75,6 +76,7 @@ export const Route = createFileRoute("/llms.txt")({
             (plate) =>
               `- ${plate.title}: ${plate.why}${plate.to ? ` (${plate.to})` : ""}`,
           ),
+          `- Position: ${forgettingOnPurpose.title} (${forgettingOnPurpose.path})`,
           "- Field background (general AI, not the city spec): /info#field",
           "",
           "## Core principles (Development Divergence)",

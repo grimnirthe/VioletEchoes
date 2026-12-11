@@ -2,6 +2,7 @@ import { Link, createFileRoute } from "@tanstack/react-router";
 import { SiteShell } from "@/components/site-shell";
 import { PageNav } from "@/components/page-nav";
 import { blueprintIntro, blueprintPlates } from "@/data/blueprint";
+import { forgettingOnPurpose } from "@/data/forgetting-on-purpose";
 import { straightInfoPages } from "@/data/straight-info";
 
 export const Route = createFileRoute("/info/")({
@@ -77,6 +78,36 @@ function InfoHub() {
           </Link>{" "}
           if you wanted the island instead.
         </p>
+
+        <section
+          aria-labelledby="facts-position"
+          className="mt-14 scroll-mt-24 border-t border-[var(--color-border)] pt-10"
+        >
+          <h2
+            id="facts-position"
+            className="text-xs uppercase tracking-[0.2em] text-[var(--color-gold)]"
+          >
+            Position
+          </h2>
+          <ul className="mt-4">
+            <li>
+              <Link
+                to={forgettingOnPurpose.path}
+                className="block rounded-[var(--radius-xl)] border border-[var(--color-gold)]/45 bg-[var(--color-surface)] p-5 transition-colors hover:border-[var(--color-gold)]"
+              >
+                <p className="text-xs uppercase tracking-[0.16em] text-[var(--color-gold)]">
+                  Position
+                </p>
+                <h3 className="mt-1 font-display text-2xl text-[var(--color-fg)]">
+                  {forgettingOnPurpose.title}
+                </h3>
+                <p className="mt-2 text-sm leading-relaxed text-[var(--color-muted)]">
+                  {forgettingOnPurpose.hook}
+                </p>
+              </Link>
+            </li>
+          </ul>
+        </section>
 
         <section id="field" className="mt-14 scroll-mt-24 border-t border-[var(--color-border)] pt-10">
           <h2 className="font-display text-2xl text-[var(--color-fg)]">Field background</h2>
