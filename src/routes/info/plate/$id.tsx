@@ -50,7 +50,6 @@ function PlatePage() {
         <PageNav section="Facts" sectionTo="/info" current={plate.title} />
         <article className="space-y-10">
           <header className="space-y-3">
-            <p className="text-xs uppercase tracking-[0.18em] text-[var(--color-gold)]">{plate.kicker}</p>
             <h1 className="font-display text-4xl tracking-tight text-[var(--color-fg)] sm:text-5xl">
               {plate.title}
             </h1>

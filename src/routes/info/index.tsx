@@ -44,14 +44,10 @@ function InfoHub() {
         </aside>
 
         <ol className="mt-10 space-y-4">
-          {blueprintPlates.map((plate, index) => (
+          {blueprintPlates.map((plate) => (
             <li key={plate.id} id={plate.id} className="scroll-mt-24">
               <article className="rounded-[var(--radius-xl)] border border-[var(--color-border)] bg-[var(--color-surface)] p-5">
-                <p className="text-xs uppercase tracking-[0.16em] text-[var(--color-gold)]">
-                  Plate {String(index + 1).padStart(2, "0")}
-                  {plate.to ? " · written" : ""}
-                </p>
-                <h2 className="mt-1 font-display text-2xl text-[var(--color-fg)]">
+                <h2 className="font-display text-2xl text-[var(--color-fg)]">
                   {plate.to ? (
                     <Link
                       to="/info/plate/$id"
