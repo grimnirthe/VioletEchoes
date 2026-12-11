@@ -5,6 +5,7 @@ import { PageNav } from "@/components/page-nav";
 import { MediaFrame } from "@/components/media-frame";
 import { media, systemsGallery } from "@/data/media";
 import { entries } from "@/data/world";
+import { straightInfoPages } from "@/data/straight-info";
 import { getVideoOverview } from "@/data/podcast";
 
 export const Route = createFileRoute("/systems")({
@@ -71,6 +72,25 @@ function SystemsPage() {
           <p className="text-[var(--color-muted)]">
             Heartwood, violet arteries, local minds — and how the city remembers. Not everything
             should be kept. What matters must be practiced.
+          </p>
+          <p className="text-sm text-[var(--color-subtle)]">
+            The spec:{" "}
+            <Link to="/info" className="text-[var(--color-primary-soft)] underline-offset-2 hover:underline">
+              The blueprint
+            </Link>
+            . Field background:{" "}
+            {straightInfoPages.map((page, i) => (
+              <span key={page.slug}>
+                <Link
+                  to="/info/$slug"
+                  params={{ slug: page.slug }}
+                  className="text-[var(--color-primary-soft)] underline-offset-2 hover:underline"
+                >
+                  {page.title}
+                </Link>
+                {i < straightInfoPages.length - 1 ? " · " : null}
+              </span>
+            ))}
           </p>
         </header>
 

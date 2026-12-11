@@ -73,6 +73,16 @@ function CityPage() {
             Longhouses that keep the beam warm. Dual-layer geography: functional systems and lived
             neighborhoods.
           </p>
+          <p className="text-sm text-[var(--color-subtle)]">
+            Want the spec?{" "}
+            <Link
+              to="/info"
+              className="text-[var(--color-primary-soft)] underline-offset-2 hover:underline"
+            >
+              The blueprint
+            </Link>
+            .
+          </p>
         </header>
 
         <section className="mt-8 space-y-3">

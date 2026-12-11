@@ -1,4 +1,5 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { blueprintPlates } from "@/data/blueprint";
 import { llmsContributionBlock } from "@/data/collaborate";
 import { entries, glossaryTerms, principles, siteMeta, cityLook } from "@/data/world";
 
@@ -39,6 +40,8 @@ export const Route = createFileRoute("/llms.txt")({
           "- Credits & source verification: /credits",
           "- Collaboration (humans & models): /collaborate",
           "- Culture commons (music & art contributions): /culture",
+          "- Facts (science door, the spec): /info",
+          "- City (culture door): /city",
           "- City Updates (public change log): /updates",
           "- Updates JSON feed: /api/updates.json",
           "- Git commits feed: /api/commits.json",
@@ -65,6 +68,14 @@ export const Route = createFileRoute("/llms.txt")({
           "- Models draft only; human hearth accepts before production updates.",
           "",
           ...llmsContributionBlock.split("\n"),
+          "",
+          "## Science door — the blueprint",
+          "Facts is the technical spec. The city door is culture. These lines are why each part was drawn this way. They are not measurements.",
+          ...blueprintPlates.map(
+            (plate) =>
+              `- ${plate.title}: ${plate.why}${plate.to ? ` (${plate.to})` : ""}`,
+          ),
+          "- Field background (general AI, not the city spec): /info#field",
           "",
           "## Core principles (Development Divergence)",
           ...principles.map((p) => `- ${p.title}: ${p.text}`),

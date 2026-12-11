@@ -1,3 +1,4 @@
+import { blueprintPlates } from "@/data/blueprint";
 import {
   pulseAckInstruction,
   pulseTransmission,
@@ -43,11 +44,14 @@ export function worldJsonPayload() {
         commitsJson: "/api/commits.json",
         companions: "/bible/companions",
         docs: "/info",
+        blueprint: "/info",
+        city: "/city",
         worldJson: "/world.json",
         thisJson: "/api/world.json",
       },
     },
     principles,
+    blueprint: blueprintPlates,
     entries,
     glossary: glossaryTerms,
     latestUpdates: latestUpdates(8),
