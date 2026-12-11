@@ -1623,12 +1623,13 @@ export const nav: NavItem[] = [
     to: "/info",
     label: "Facts",
     children: [
-      { to: "/info", label: "Straight Info", note: "Plain words. No lore." },
+      { to: "/info", label: "The blueprint", note: "Science door · the spec" },
       {
         to: "/info/forgetting-on-purpose",
         label: "Forgetting on purpose",
         note: "Position",
       },
+      { to: "/info#field", label: "Field background", note: "Terms, not the city" },
       { to: "/info/edge-computing", label: "Edge computing", note: "Local vs cloud" },
       { to: "/info/on-your-own-machine", label: "On your machine", note: "Weights, memory, privacy" },
       { to: "/info/ai-memory", label: "AI memory", note: "Why it forgets" },

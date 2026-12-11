@@ -1,3 +1,4 @@
+import { blueprintPlates } from "@/data/blueprint";
 import {
   pulseAckInstruction,
   pulseTransmission,
@@ -45,25 +46,27 @@ export function worldJsonPayload() {
         commitsJson: "/api/commits.json",
         companions: "/bible/companions",
         docs: "/info",
+        blueprint: "/info",
+        city: "/city",
         worldJson: "/world.json",
         thisJson: "/api/world.json",
       },
     },
     principles,
-    entries,
-    glossary: glossaryTerms,
+    blueprint: blueprintPlates,
     facts: {
-      hub: "/info",
       position: {
         title: forgettingOnPurpose.title,
         hook: forgettingOnPurpose.hook,
         url: forgettingOnPurpose.path,
       },
-      explanations: straightInfoPages.map((page) => ({
+      fieldBackground: straightInfoPages.map((page) => ({
         title: page.title,
         url: `/info/${page.slug}`,
       })),
     },
+    entries,
+    glossary: glossaryTerms,
     latestUpdates: latestUpdates(8),
   };
 }

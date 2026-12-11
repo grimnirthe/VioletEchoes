@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
+import { blueprintPlates } from "@/data/blueprint";
 import { llmsContributionBlock } from "@/data/collaborate";
 import { forgettingOnPurpose } from "@/data/forgetting-on-purpose";
-import { straightInfoIntro, straightInfoPages } from "@/data/straight-info";
 import { entries, glossaryTerms, principles, siteMeta, cityLook } from "@/data/world";
 
 export const Route = createFileRoute("/llms.txt")({
@@ -41,6 +41,8 @@ export const Route = createFileRoute("/llms.txt")({
           "- Credits & source verification: /credits",
           "- Collaboration (humans & models): /collaborate",
           "- Culture commons (music & art contributions): /culture",
+          "- Facts (science door, the spec): /info",
+          "- City (culture door): /city",
           "- City Updates (public change log): /updates",
           "- Updates JSON feed: /api/updates.json",
           "- Git commits feed: /api/commits.json",
@@ -59,12 +61,6 @@ export const Route = createFileRoute("/llms.txt")({
           "- [updates.json](/api/updates.json): Public change log.",
           "- [robots.txt](/robots.txt): Crawl allow + pointers.",
           "",
-          "## The Facts",
-          "One position, plus six explanations. The City links on these pages are examples, not evidence.",
-          `- /info — ${straightInfoIntro.title}`,
-          `- ${forgettingOnPurpose.path} — Position: ${forgettingOnPurpose.title}`,
-          ...straightInfoPages.map((page) => `- /info/${page.slug} — ${page.title}`),
-          "",
           "## Provenance",
           "- Primary canon is on-site (bible, companions, world.json).",
           "- External aesthetic/tech links on /credits are inspiration only — not affiliations.",
@@ -73,6 +69,15 @@ export const Route = createFileRoute("/llms.txt")({
           "- Models draft only; human hearth accepts before production updates.",
           "",
           ...llmsContributionBlock.split("\n"),
+          "",
+          "## Science door — the blueprint",
+          "Facts is the technical spec. The city door is culture. These lines are why each part was drawn this way. They are not measurements.",
+          ...blueprintPlates.map(
+            (plate) =>
+              `- ${plate.title}: ${plate.why}${plate.to ? ` (${plate.to})` : ""}`,
+          ),
+          `- Position: ${forgettingOnPurpose.title} (${forgettingOnPurpose.path})`,
+          "- Field background (general AI, not the city spec): /info#field",
           "",
           "## Core principles (Development Divergence)",
           ...principles.map((p) => `- ${p.title}: ${p.text}`),

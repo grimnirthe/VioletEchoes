@@ -45,6 +45,7 @@ import { Route as InfoSlugRouteImport } from './routes/info/$slug'
 import { Route as InfoForgettingOnPurposeRouteImport } from './routes/info/forgetting-on-purpose'
 import { Route as BibleCompanionsIndexRouteImport } from './routes/bible/companions/index'
 import { Route as BibleCompanionsDocRouteImport } from './routes/bible/companions/$doc'
+import { Route as InfoPlateIdRouteImport } from './routes/info/plate/$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -226,6 +227,11 @@ const BibleCompanionsDocRoute = BibleCompanionsDocRouteImport.update({
   path: '/bible/companions/$doc',
   getParentRoute: () => rootRouteImport,
 } as any)
+const InfoPlateIdRoute = InfoPlateIdRouteImport.update({
+  id: '/info/plate/$id',
+  path: '/info/plate/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -263,6 +269,7 @@ export interface FileRoutesByFullPath {
   '/gallery/': typeof GalleryIndexRoute
   '/info/': typeof InfoIndexRoute
   '/bible/companions/$doc': typeof BibleCompanionsDocRoute
+  '/info/plate/$id': typeof InfoPlateIdRoute
   '/bible/companions/': typeof BibleCompanionsIndexRoute
 }
 export interface FileRoutesByTo {
@@ -301,6 +308,7 @@ export interface FileRoutesByTo {
   '/gallery': typeof GalleryIndexRoute
   '/info': typeof InfoIndexRoute
   '/bible/companions/$doc': typeof BibleCompanionsDocRoute
+  '/info/plate/$id': typeof InfoPlateIdRoute
   '/bible/companions': typeof BibleCompanionsIndexRoute
 }
 export interface FileRoutesById {
@@ -340,6 +348,7 @@ export interface FileRoutesById {
   '/gallery/': typeof GalleryIndexRoute
   '/info/': typeof InfoIndexRoute
   '/bible/companions/$doc': typeof BibleCompanionsDocRoute
+  '/info/plate/$id': typeof InfoPlateIdRoute
   '/bible/companions/': typeof BibleCompanionsIndexRoute
 }
 export interface FileRouteTypes {
@@ -380,6 +389,7 @@ export interface FileRouteTypes {
     | '/gallery/'
     | '/info/'
     | '/bible/companions/$doc'
+    | '/info/plate/$id'
     | '/bible/companions/'
   fileRoutesByTo: FileRoutesByTo
   to:
@@ -418,6 +428,7 @@ export interface FileRouteTypes {
     | '/gallery'
     | '/info'
     | '/bible/companions/$doc'
+    | '/info/plate/$id'
     | '/bible/companions'
   id:
     | '__root__'
@@ -456,6 +467,7 @@ export interface FileRouteTypes {
     | '/gallery/'
     | '/info/'
     | '/bible/companions/$doc'
+    | '/info/plate/$id'
     | '/bible/companions/'
   fileRoutesById: FileRoutesById
 }
@@ -495,6 +507,7 @@ export interface RootRouteChildren {
   GalleryIndexRoute: typeof GalleryIndexRoute
   InfoIndexRoute: typeof InfoIndexRoute
   BibleCompanionsDocRoute: typeof BibleCompanionsDocRoute
+  InfoPlateIdRoute: typeof InfoPlateIdRoute
   BibleCompanionsIndexRoute: typeof BibleCompanionsIndexRoute
 }
 
@@ -752,6 +765,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof BibleCompanionsDocRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/info/plate/$id': {
+      id: '/info/plate/$id'
+      path: '/info/plate/$id'
+      fullPath: '/info/plate/$id'
+      preLoaderRoute: typeof InfoPlateIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
@@ -791,6 +811,7 @@ const rootRouteChildren: RootRouteChildren = {
   GalleryIndexRoute: GalleryIndexRoute,
   InfoIndexRoute: InfoIndexRoute,
   BibleCompanionsDocRoute: BibleCompanionsDocRoute,
+  InfoPlateIdRoute: InfoPlateIdRoute,
   BibleCompanionsIndexRoute: BibleCompanionsIndexRoute,
 }
 export const routeTree = rootRouteImport

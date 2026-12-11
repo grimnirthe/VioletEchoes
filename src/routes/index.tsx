@@ -125,14 +125,15 @@ function HomePage() {
             >
               <div>
                 <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-gold)]">
-                  The Facts
+                  The science door
                 </p>
-                <h2 className="mt-2 font-display text-3xl text-[var(--color-fg)]">Straight Info</h2>
+                <h2 className="mt-2 font-display text-3xl text-[var(--color-fg)]">The blueprint</h2>
                 <p className="mt-3 max-w-md text-base leading-relaxed text-[var(--color-muted)]">
-                  Forgetting on purpose. What we refuse to keep, and what that costs.
+                  How the city is specified to run, and why each part was drawn that way. For
+                  research and engineering.
                 </p>
               </div>
-              <p className="mt-8 text-sm text-[var(--color-primary-soft)]">Open the facts →</p>
+              <p className="mt-8 text-sm text-[var(--color-primary-soft)]">Open the spec →</p>
             </Link>
 
             <Link
@@ -147,7 +148,7 @@ function HomePage() {
               <div className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[var(--color-bg)] via-[color-mix(in_oklab,var(--color-bg)_55%,transparent)] to-[color-mix(in_oklab,var(--color-bg)_35%,transparent)]" />
               <div className="relative">
                 <p className="text-xs font-medium uppercase tracking-[0.18em] text-[var(--color-gold)]">
-                  Enter the City
+                  The culture door
                 </p>
                 <h2 className="mt-2 font-display text-3xl text-[var(--color-fg)]">The island</h2>
                 <p className="mt-3 max-w-md text-base leading-relaxed text-[var(--color-muted)]">
