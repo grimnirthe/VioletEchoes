@@ -173,7 +173,7 @@ function MusicPage() {
                 href="/player/index.html"
                 className="inline-flex items-center gap-1.5 rounded-full border border-[var(--color-primary)]/40 bg-[var(--color-surface)] px-3 py-1.5 text-sm text-[var(--color-primary-soft)] hover:border-[var(--color-primary)]"
               >
-                Kitty Player
+                Kitty Player · on this phone
               </a>
               <a
                 href={musicHub.sunoProfile}
