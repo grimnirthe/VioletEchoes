@@ -140,7 +140,20 @@ export default defineConfig(({ command }) => ({
     authPopupPlugin(),
     tailwindcss(),
     tanstackStart(),
-    ...(command === "build" ? [nitro({ preset: "vercel" })] : []),
+    ...(command === "build"
+      ? [
+          nitro({
+            preset: "vercel",
+            routeRules: {
+              "/player": { redirect: "/player/index.html" },
+              "/player/": { redirect: "/player/index.html" },
+              "/player/manifest.webmanifest": {
+                headers: { "content-type": "application/manifest+json" },
+              },
+            },
+          }),
+        ]
+      : []),
     viteReact(),
   ],
 }));

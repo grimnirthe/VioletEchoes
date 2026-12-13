@@ -170,6 +170,12 @@ function MusicPage() {
             </p>
             <div className="flex flex-wrap gap-2 pt-1">
               <a
+                href="/player/index.html"
+                className="inline-flex items-center gap-1.5 rounded-full border border-[var(--color-primary)]/40 bg-[var(--color-surface)] px-3 py-1.5 text-sm text-[var(--color-primary-soft)] hover:border-[var(--color-primary)]"
+              >
+                Kitty Player
+              </a>
+              <a
                 href={musicHub.sunoProfile}
                 target="_blank"
                 rel="noopener noreferrer"

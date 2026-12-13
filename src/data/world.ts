@@ -1608,6 +1608,8 @@ export type NavLink = {
   label: string;
   /** Short helper under the label in dropdowns */
   note?: string;
+  /** Load with a normal navigation, outside the city router. */
+  plain?: boolean;
 };
 
 export type NavItem = {
@@ -1711,6 +1713,12 @@ export const nav: NavItem[] = [
     label: "Echoes",
     children: [
       { to: "/music", label: "Echoes room", note: "Bed · anthem · catalog" },
+      {
+        to: "/player/index.html",
+        label: "Kitty Player",
+        note: "Songs stay on this phone",
+        plain: true,
+      },
       { to: "/music#dual-layer", label: "Dual-Layer City", note: "Cultural cinematic · ~7 min" },
       { to: "/music#memory-form", label: "Memory Form", note: "Star · short form" },
       { to: "/music#memory-theory", label: "Memory Theory", note: "Star · long form" },

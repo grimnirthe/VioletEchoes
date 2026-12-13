@@ -160,7 +160,7 @@ function NavDropdown({
                     ) : null}
                   </>
                 );
-                if (hash) {
+                if (hash || child.plain) {
                   return (
                     <a
                       key={child.to}
